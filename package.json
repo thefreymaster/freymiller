@@ -1,0 +1,13 @@
+{
+  "name": "freymiller",
+  "version": "1.0.0",
+  "description": "",
+  "author": "",
+  "main": "index.js",
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ],
+  "license": "MIT"
+}
